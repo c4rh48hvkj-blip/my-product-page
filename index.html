@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>极简保温杯</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 微软雅黑;
+      background: #f8f8f8;
+      color: #333;
+    }
+
+    /* 顶部导航 */
+    nav {
+      background: white;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    }
+    nav .logo { font-size: 22px; font-weight: bold; color: #4f8ef7; }
+    nav .cart-btn {
+      background: #4f8ef7;
+      color: white;
+      border: none;
+      padding: 10px 25px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 15px;
+    }
+
+    /* 主图区域 */
+    .hero {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .hero h1 { font-size: 52px; margin-bottom: 15px; }
+    .hero p { font-size: 20px; opacity: 0.9; margin-bottom: 30px; }
+    .hero .price { font-size: 42px; font-weight: bold; margin-bottom: 30px; }
+    .hero .buy-btn {
+      background: white;
+      color: #764ba2;
+      border: none;
+      padding: 18px 60px;
+      font-size: 20px;
+      border-radius: 40px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    /* 卖点区域 */
+    .features {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 60px 40px;
+      flex-wrap: wrap;
+    }
+    .feature-card {
+      background: white;
+      border-radius: 20px;
+      padding: 40px 30px;
+      text-align: center;
+      width: 220px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    }
+    .feature-card .icon { font-size: 48px; margin-bottom: 15px; }
+    .feature-card h3 { font-size: 18px; margin-bottom: 10px; }
+    .feature-card p { color: #888; font-size: 14px; }
+
+    /* 底部 */
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #aaa;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 导航 -->
+  <nav>
+    <div class="logo">🥤 极简水杯</div>
+    <button class="cart-btn" onclick="addCart()">🛒 加入购物车</button>
+  </nav>
+
+  <!-- 主图 -->
+  <div class="hero">
+    <h1>保温12小时</h1>
+    <p>早上装的热水，下班还是烫的</p>
+    <div class="price">¥79</div>
+    <button class="buy-btn" onclick="buyNow()">立即购买</button>
+  </div>
+
+  <!-- 卖点 -->
+  <div class="features">
+    <div class="feature-card">
+      <div class="icon">🧊</div>
+      <h3>全天候保温</h3>
+      <p>冰的烫的，保温12小时不是问题</p>
+    </div>
+    <div class="feature-card">
+      <div class="icon">🚗</div>
+      <h3>单手开盖</h3>
+      <p>开车喝水不怕洒，一键开盖超方便</p>
+    </div>
+    <div class="feature-card">
+      <div class="icon">👜</div>
+      <h3>细腰设计</h3>
+      <p>塞进任何书包侧袋，随身携带无压力</p>
+    </div>
+    <div class="feature-card">
+      <div class="icon">🧼</div>
+      <h3>304不锈钢</h3>
+      <p>食品级材质，直接扔洗碗机也没问题</p>
+    </div>
+  </div>
+
+  <footer>© 2025 极简水杯 · 包邮到家</footer>
+
+  <script>
+    function buyNow() {
+      alert("🎉 下单成功！今天发货，明天到家！")
+    }
+    function addCart() {
+      alert("✅ 已加入购物车！")
+    }
+  </script>
+
+</body>
+</html>
